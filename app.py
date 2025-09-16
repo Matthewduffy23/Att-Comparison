@@ -82,7 +82,12 @@ def clean_label(s: str) -> str:
     s = s.replace("Non-penalty goals per 90", "Non-Pen Goals")
     s = s.replace("xG per 90", "xG").replace("xA per 90", "xA")
     s = s.replace("Passes per 90", "Passes")
-    s = s.replace("Passes to penalty area per 90", "Passes to PA")
+    s = s.replace("Accurate passes, %", "Passing %")
+    s = s.replace("Smart passes per 90", "Smart Passes")
+    s = s.replace("Progressive runs per 90", "Progressive runs")
+    s = s.replace("Touches in box per 90", "Touches in Box")
+    s = s.replace("Successful dribbles, %", "Dribbling Success %")
+    s = s.replace("Passes to penalty area per 90", "Passes to Pen Area")
     return s
 
 # ---------------- Sidebar ----------------
